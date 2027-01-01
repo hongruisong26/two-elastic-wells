@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying preprint when referencing these proofs."
+type: software
+title: "Lean formalization of Incompatibility of Two Elastic Wells in Arbitrary Dimension"
+authors:
+  - family-names: Song
+    given-names: Hongrui
+    orcid: "https://orcid.org/0009-0001-3179-6000"
+preferred-citation:
+  type: unpublished
+  title: "Incompatibility of Two Elastic Wells in Arbitrary Dimension"
+  authors:
+    - family-names: Song
+      given-names: Hongrui
+      orcid: "https://orcid.org/0009-0001-3179-6000"
+  year: 2026
+  status: preprint
+  version: "v1"
+  notes: "Preprint on Zenodo, version 1."
+  doi: "10.5281/zenodo.25844127"
+  url: "https://zenodo.org/records/25844127"

@@ -1,0 +1,4 @@
+* text=auto eol=lf
+# Preserve the exact bytes of the 200 archived files, including mixed endings.
+Lean/* -text !eol
+Lean/lake-manifest.json text eol=lf
