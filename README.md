@@ -1,5 +1,7 @@
 # Incompatibility of Two Elastic Wells in Arbitrary Dimension
 
+[![Verify Lean proofs](https://github.com/hongruisong26/two-elastic-wells/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/hongruisong26/two-elastic-wells/actions/workflows/verify.yml)
+
 **Hongrui Song** · Lean 4.36.0 · [Preprint and archived sources, v1](https://doi.org/10.5281/zenodo.25844127)
 
 [Main theorem](Lean/ElasticFull.lean#L62-L72) · [Definitions](Lean/ElasticSobolevField.lean#L26-L39) · [Proof guide](GUIDE.md) · [Verify locally](#verify-locally)
